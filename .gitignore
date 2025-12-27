@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.DS_Store
+# Virtual environments
+.venv
+venv/
+
+# Environment variables
+.env
+
+# Python virtual environment
+.venv/
